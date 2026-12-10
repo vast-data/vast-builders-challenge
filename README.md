@@ -6,19 +6,15 @@ Build with video:
 
 The infrastructure is already running, so you skip straight to the interesting part: turning hours of video into something that searches, reasons, and acts.
 
-## 1. Access VAST AI OS
+## 1. Access Environment
 
-1. Go to [workshop.thecosmoslabs.com](https://workshop.thecosmoslabs.com).
-2. Enter the email address you were given.
-3. Click **Open Desktop** to open your lab VM:
+Follow the onboarding instructions provided.
 
-<p align="center"><img src="docs/images/vm-load.png" alt="The VM link on the VAST workshop home page" width="90%"></p>
+### Using a coding agent
 
-### Using Cursor
+Load your coding agent and open the directory `vast-builders-challenge`. Describe what you want in plain language and let it work, like this:
 
-Cursor is your coding agent. Describe what you want in plain language and let it work, like this:
-
-<p align="center"><img src="docs/images/cursor-agent-prompt.png" alt="The Cursor agent panel with the prompt: what's in the index? show me a few examples" width="90%"></p>
+<p align="center"><img src="docs/images/cursor-agent-prompt.png" alt="A coding agent panel with the prompt: what's in the index? show me a few examples" width="90%"></p>
 
 ## 2. Video Search & Summary UI (Demo App)
 > 💡 This example app runs on the same API as the skills (`.cursor/skills`) you will be using. It's a built idea of what you can build, and a quick way to explore the footage.
